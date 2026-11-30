@@ -9,7 +9,7 @@
 
 ---
 
-#### 📐 常用公式
+#### 📐 人生公式
 
 $$\LARGE e\big((e+\pi)(e+e+\pi)\big)^e + \frac{e}{(\pi^e - e)(e + e^\pi - \pi^e)} \approx 114514.1919810$$
 

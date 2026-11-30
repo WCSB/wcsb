@@ -48,6 +48,7 @@ $$\LARGE \sum_{i=1}^{\text{QQ}}\varphi(i)=67565407353755576$$
 | :--- | :--- | :---: |
 | **奶蛙工坊** | 独立开发并上线于 B 站 Toy 平台的互动小游戏 | [立即游玩 ↗](https://www.bilibili.com/toy/naifrog-workshop) |
 | **扎啤方块** | 独立开发并上线于 B 站 Toy 平台的益智小游戏 | [立即游玩 ↗](https://www.bilibili.com/toy/zhapi-blocks) |
+| **一只奶蛙有多大？** | 独立开发并上线于 B 站 Toy 平台的宇宙尺度互动图鉴 | [立即游玩 ↗](https://www.bilibili.com/toy/naiwa-scale-atlas) |
 
 ---
 
@@ -64,7 +65,7 @@ $$\LARGE \sum_{i=1}^{\text{QQ}}\varphi(i)=67565407353755576$$
 #### 🎮 极客彩蛋 & 趣味工具箱
 
 - **模拟器与小游戏**：[教练模拟器](https://seve42.github.io/OItrainer/start.html) · [大厂模拟器](https://www.bigtech-simulator.com/) · [训练反应速度](https://toolonline.net/shult-grid)
-- **奇趣与彩蛋**：[观察宇宙尺度](https://htwins.net/scale2/) · [%siyuan](https://lmoliver.github.io/mosiyuan/index.html) · [神秘网站](https://fuun.fun/) · [无聊点我随机网站](https://theuselessweb.com/)
+- **奇趣与彩蛋**：[%siyuan](https://lmoliver.github.io/mosiyuan/index.html) · [神秘网站](https://fuun.fun/) · [无聊点我随机网站](https://theuselessweb.com/)
 
 ---
 

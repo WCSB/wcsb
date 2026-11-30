@@ -13,6 +13,8 @@
 
 $$\LARGE e\big((e+\pi)(e+e+\pi)\big)^e + \frac{e}{(\pi^e - e)(e + e^\pi - \pi^e)} \approx 114514.1919810$$
 
+<p align="center"><em>—— 逸一时误一世</em></p>
+
 #### 📡 Contact · 联系我
 
 本人 QQ 满足如下等式，请自行计算：

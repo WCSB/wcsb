@@ -7,8 +7,8 @@
 
 #### ⚡ Focus Areas · 核心方向
 
-- **Competitive Programming / 算法竞赛**：数据结构、图论、动态规划、数论、字符串与计算几何
-- **Modern C++ / 高性能编程**：模板抽象、STL / `pb_ds`、低常数与内存友好实现
+- **Competitive Programming / 算法竞赛**：数据结构、图论、动态规划、数论与字符串
+- **Modern C++ / 高性能编程**：模板抽象、低常数与内存友好实现
 - **Engineering & Tooling / 工程与工具**：Go、Python、自动化脚本与效率工具
 
 #### 🛠 Tech Stack · 技术栈

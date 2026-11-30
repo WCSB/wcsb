@@ -9,6 +9,12 @@
 
 ---
 
+#### 📐 常用公式
+
+$$\LARGE e\big((e+\pi)(e+e+\pi)\big)^e + \frac{e}{(\pi^e - e)(e + e^\pi - \pi^e)} \approx 114514.1919810$$
+
+---
+
 #### ⚡ Focus Areas · 核心方向
 
 - **Competitive Programming / 算法竞赛**：数据结构、图论、动态规划、数论与字符串
@@ -45,6 +51,13 @@ $$\sum_{i=1}^{\text{QQ}}\varphi(i)=67565407353755576$$
 
 ---
 
+#### 🎮 极客彩蛋 & 趣味工具箱
+
+- **模拟器与小游戏**：[教练模拟器](https://seve42.github.io/OItrainer/start.html) · [大厂模拟器](https://www.bigtech-simulator.com/) · [奶蛙工坊](https://www.bilibili.com/toy/naifrog-workshop) · [扎啤方块](https://www.bilibili.com/toy/zhapi-blocks) · [训练反应速度](https://toolonline.net/shult-grid)
+- **奇趣与彩蛋**：[观察宇宙尺度](https://htwins.net/scale2/) · [%siyuan](https://lmoliver.github.io/mosiyuan/index.html) · [神秘网站](https://fuun.fun/) · [无聊点我随机网站](https://theuselessweb.com/)
+
+---
+
 <details>
 <summary>🏆 <b>洛谷 4k 题纪念 & 算法备忘图</b>（点击展开）</summary>
 
@@ -61,19 +74,5 @@ $$\sum_{i=1}^{\text{QQ}}\varphi(i)=67565407353755576$$
 ![。](./assets/memo-1.png)
 
 ![](./assets/memo-2.png)
-
-</details>
-
-<details>
-<summary>🎮 <b>极客彩蛋 & 趣味工具箱</b>（点击展开）</summary>
-
-<br>
-
-**常用公式：**
-
-$$e\big((e+\pi)(e+e+\pi)\big)^e + \frac{e}{(\pi^e - e)(e + e^\pi - \pi^e)} \approx 114514.1919810$$
-
-- **模拟器与小游戏**：[教练模拟器](https://seve42.github.io/OItrainer/start.html) · [大厂模拟器](https://www.bigtech-simulator.com/) · [奶蛙工坊](https://www.bilibili.com/toy/naifrog-workshop) · [扎啤方块](https://www.bilibili.com/toy/zhapi-blocks) · [训练反应速度](https://toolonline.net/shult-grid)
-- **奇趣与彩蛋**：[观察宇宙尺度](https://htwins.net/scale2/) · [%siyuan](https://lmoliver.github.io/mosiyuan/index.html) · [神秘网站](https://fuun.fun/) · [无聊点我随机网站](https://theuselessweb.com/)
 
 </details>

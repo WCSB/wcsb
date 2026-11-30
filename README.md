@@ -13,6 +13,14 @@
 
 $$\LARGE e\big((e+\pi)(e+e+\pi)\big)^e + \frac{e}{(\pi^e - e)(e + e^\pi - \pi^e)} \approx 114514.1919810$$
 
+#### 📡 Contact · 联系我
+
+本人 QQ 满足如下等式，请自行计算：
+
+$$\LARGE \sum_{i=1}^{\text{QQ}}\varphi(i)=67565407353755576$$
+
+> 📍 Hangzhou, China · 🔒 Core algorithm templates & problem sets are currently maintained in private repositories.
+
 ---
 
 #### ⚡ Focus Areas · 核心方向
@@ -28,16 +36,6 @@ $$\LARGE e\big((e+\pi)(e+e+\pi)\big)^e + \frac{e}{(\pi^e - e)(e + e^\pi - \pi^e)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-#### 📡 Contact · 联系我
-
-本人 QQ 满足如下等式，请自行计算：
-
-$$\sum_{i=1}^{\text{QQ}}\varphi(i)=67565407353755576$$
-
-> 📍 Hangzhou, China · 🔒 Core algorithm templates & problem sets are currently maintained in private repositories.
 
 ---
 

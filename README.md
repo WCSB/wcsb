@@ -5,7 +5,7 @@
 
 [![Zhihu](https://img.shields.io/badge/知乎-wc--wc-0066FF?style=flat-square&logo=zhihu&logoColor=white)](https://www.zhihu.com/people/wc-wc)
 [![Bilibili](https://img.shields.io/badge/Bilibili-主页-FB7299?style=flat-square&logo=bilibili&logoColor=white)](https://space.bilibili.com/55927668)
-[![CSP 2023](https://img.shields.io/badge/洛谷博客-CSP2023%20题解-0E90D2?style=flat-square)](https://www.luogu.com.cn/blog/wcsb/post-2023-csp-ti-xie-ru-men-zu-ti-gao-zu-post)
+[![Luogu Blog](https://img.shields.io/badge/洛谷-个人博客-0E90D2?style=flat-square)](https://www.luogu.com.cn/user/54357/article)
 
 ---
 
@@ -52,15 +52,15 @@ $$\sum_{i=1}^{\text{QQ}}\varphi(i)=67565407353755576$$
 
 **洛谷 4k 题纪念**
 
-![洛谷4k题纪念](https://cdn.luogu.com.cn/upload/image_hosting/eljgpxwo.png)
+![洛谷4k题纪念](./assets/luogu-4k.png)
 
 **因数个数**
 
-![因数个数](https://cdn.luogu.com.cn/upload/image_hosting/bc2pnqny.png)
+![因数个数](./assets/divisor-count.png)
 
-![。](https://cdn.luogu.com.cn/upload/image_hosting/06iddqhs.png)
+![。](./assets/memo-1.png)
 
-![](https://cdn.luogu.com.cn/upload/image_hosting/f9oafttm.png)
+![](./assets/memo-2.png)
 
 </details>
 

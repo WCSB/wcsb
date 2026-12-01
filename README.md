@@ -49,6 +49,7 @@ $$\LARGE \sum_{i=1}^{\text{QQ}}\varphi(i)=67565407353755576$$
 | **奶蛙工坊** | 独立开发并上线于 B 站 Toy 平台的互动小游戏 | [立即游玩 ↗](https://www.bilibili.com/toy/naifrog-workshop) |
 | **扎啤方块** | 独立开发并上线于 B 站 Toy 平台的益智小游戏 | [立即游玩 ↗](https://www.bilibili.com/toy/zhapi-blocks) |
 | **一只奶蛙有多大？** | 独立开发并上线于 B 站 Toy 平台的宇宙尺度互动图鉴 | [立即游玩 ↗](https://www.bilibili.com/toy/naiwa-scale-atlas) |
+| **奶蛙六点半** | 独立开发并上线于 B 站 Toy 平台的股市模拟小游戏（远离股市） | [立即游玩 ↗](https://www.bilibili.com/toy/naiwa-sixthirty) |
 
 ---
 

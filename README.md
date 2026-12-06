@@ -47,7 +47,7 @@ $$\LARGE \sum_{i=1}^{\text{QQ}}\varphi(i)=67565407353755576$$
 | 作品 | 简介 | 体验 |
 | :--- | :--- | :---: |
 | [![扎啤方块](https://img.shields.io/badge/🍺%20扎啤方块-FF6B00?style=flat-square)](https://www.bilibili.com/toy/zhapi-blocks) | **独立开发并上线于 B 站 Toy 平台的益智小游戏** | [![立即游玩](https://img.shields.io/badge/▶%20立即游玩-FF6B00?style=flat-square)](https://www.bilibili.com/toy/zhapi-blocks) |
-| [![奶蛙六点半](https://img.shields.io/badge/🐸%20奶蛙六点半-E11D48?style=flat-square)](https://www.bilibili.com/toy/naiwa-sixthirty) | **独立开发并上线于 B 站 Toy 平台的股市模拟小游戏（远离股市）** | [![立即游玩](https://img.shields.io/badge/▶%20立即游玩-E11D48?style=flat-square)](https://www.bilibili.com/toy/naiwa-sixthirty) |
+| [![奶蛙六点半](https://img.shields.io/badge/🐸%20奶蛙六点半-E11D48?style=flat-square)](https://www.bilibili.com/toy/naiwa-sixthirty) | **独立开发并上线于 B 站 Toy 平台的博弈竞猜游戏（远离股市）** | [![立即游玩](https://img.shields.io/badge/▶%20立即游玩-E11D48?style=flat-square)](https://www.bilibili.com/toy/naiwa-sixthirty) |
 | **奶蛙工坊** | 独立开发并上线于 B 站 Toy 平台的互动小游戏 | [立即游玩 ↗](https://www.bilibili.com/toy/naifrog-workshop) |
 | **一只奶蛙有多大？** | 独立开发并上线于 B 站 Toy 平台的宇宙尺度互动图鉴 | [立即游玩 ↗](https://www.bilibili.com/toy/naiwa-scale-atlas) |
 
